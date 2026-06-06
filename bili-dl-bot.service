@@ -1,0 +1,16 @@
+[Unit]
+Description=Bilibili Download Bot (Telegram/DingTalk/Feishu)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/bili-dl-bot
+ExecStart=/usr/bin/env python3 main.py
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGTERM
+TimeoutStopSec=70
+
+[Install]
+WantedBy=default.target

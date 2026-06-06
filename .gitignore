@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+downloads/
+config.ini
+downloaded_history.json
+bilibili_credentials.json
+bilibili_runtime_cookies.txt

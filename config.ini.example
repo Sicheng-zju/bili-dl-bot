@@ -1,0 +1,55 @@
+[common]
+# 可选值: telegram、dingtalk、feishu
+platform = telegram
+
+# 轮询间隔（秒），默认 1800 = 30 分钟
+poll_interval = 1800
+
+# 下载目录，默认是脚本目录下的 downloads
+# Windows 示例: C:/bili-dl/downloads
+# Linux/macOS 示例: /home/yourname/bili-dl/downloads
+download_path = ./downloads
+
+# 终端登录后自动保存的 B 站凭证文件
+bilibili_credential_file = ./bilibili_credentials.json
+
+# 可选：Netscape 格式 cookie 文件路径，用于规避 B 站 HTTP 412
+# 例如: ./cookies.txt
+# 通常不需要手动填写，执行 python main.py bilibili-login 后会自动生成运行时 Cookie
+cookie_file =
+
+# 可选：直接复用浏览器 cookie，常见值：edge、chrome、firefox
+# 也可指定 profile，例如：edge:Default
+# 注意：Windows 下 Chromium/Edge/Chrome 可能因 Cookie 数据库锁定而失败
+cookies_from_browser =
+
+# 下载队列最大长度，防止无限堆积
+queue_maxlen = 1000
+
+[telegram]
+# 从 BotFather 获取
+# 形如 123456789:AAxxxx
+token =
+
+# 只允许该用户触发下载（数字 ID）
+allowed_user_id =
+
+[dingtalk]
+# 钉钉企业内部应用凭证（Stream 模式）
+app_key =
+app_secret =
+
+# 只允许该钉钉用户触发下载（员工 userId）
+allowed_user_id =
+
+# 可选：用于启动/停止通知的钉钉机器人 webhook
+# 不填则只能在收到用户消息后，复用会话 webhook 回复
+notify_webhook =
+
+[feishu]
+# 飞书自建应用凭证（长连接模式）
+app_id =
+app_secret =
+
+# 只允许该飞书用户触发下载（open_id）
+allowed_open_id =
